@@ -13,14 +13,14 @@ export default function Footer() {
 					</li>
 					<li>
 						<a
-							href="https://www.linkedin.com/in/nicholas-henderson-2aa52021b/"
+							href="https://www.linkedin.com/in/https://www.linkedin.com/in/nicholasbhenderson/"
 							target="_blank"
 							rel="noopener noreferrer">
 							LinkedIn
 						</a>
 					</li>
 					<li>
-						<a href="https://github.com/LilGreenGuy" target="_blank" rel="noopener noreferrer">
+						<a href="https://github.com/nickbhenderson/" target="_blank" rel="noopener noreferrer">
 							GitHub
 						</a>
 					</li>

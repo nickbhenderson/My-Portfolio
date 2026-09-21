@@ -10,8 +10,8 @@ export default function Home() {
 				<div className="container">
 					<h1>Nick Henderson</h1>
 					<p id="subtitle">
-						I'm a Junior Software Engineer based in Madison, Alabama. I'm currently working a part-time
-						web developer internship at NetSkate, Inc while pursuing my Bachelor's degree.
+						I'm a Junior Software Engineer based in Athens, Alabama. I'm currently working as a contractor learning COBOL to ultimately transition to fulltime at
+						Blue Cross Blue Shield of Alabama, in Riverchase, Alabama. I'm also currently enrolled in a Bachelor's degree program for Software Engineering at Western Governors University.
 					</p>
 					<p>
 						<a className="header-links" href="/NicholasHendersonResume.pdf" target="_blank" rel="noopener noreferrer">
@@ -162,8 +162,8 @@ export default function Home() {
 					<div id="about-text">
 						<h2>About Me</h2>
 						<p>
-							I'm a Junior Software Engineer based in Madison, Alabama. I'm currently working a part-time
-							internship at NetSkateInc while pursuing my Bachelor's degree. I love learning, creating,
+							I'm a Junior Software Engineer based in Athens, Alabama. I'm currently working as a contractor learning COBOL to ultimately transition to fulltime at
+							Blue Cross Blue Shield of Alabama, in Riverchase, Alabama. I'm also currently enrolled in a Bachelor's degree program for Software Engineering at Western Governors University. I love learning, creating,
 							and tackling new challenges. In my free time, I enjoy hiking, learning, and playing video
 							games.
 						</p>

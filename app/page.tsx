@@ -14,7 +14,7 @@ export default function Home() {
 						web developer internship at NetSkate, Inc while pursuing my Bachelor's degree.
 					</p>
 					<p>
-						<a className="header-links" href="/resume.docx" target="_blank" rel="noopener noreferrer">
+						<a className="header-links" href="/NicholasHendersonResume.pdf" target="_blank" rel="noopener noreferrer">
 							Resume
 						</a>
 						<a className="header-links" href="mailto:nickbhenderson95@gmail.com">
@@ -45,7 +45,7 @@ export default function Home() {
 						</p>
 						<p className="github-link">
 							<a
-								href="https://github.com/LilGreenGuy/Household"
+								href="https://github.com/nickbhenderson/Household"
 								target="_blank"
 								rel="noopener noreferrer">
 								View Repository
@@ -68,7 +68,7 @@ export default function Home() {
 				{/* --- Alabama --- */}
 				<div className="container projects-card">
 					<aside className="column project-img">
-						<a href="https://lilgreenguy.github.io/Alabama/" target="_blank" rel="noopener noreferrer">
+						<a href="https://nickbhenderson.github.io/Alabama/" target="_blank" rel="noopener noreferrer">
 							<img src="/images/alabama.png" alt="Alabama screenshot" />
 						</a>
 					</aside>
@@ -79,7 +79,7 @@ export default function Home() {
 							featuring a custom-made hamburger menu that animates into the state flag.
 						</p>
 						<p className="github-link">
-							<a href="https://github.com/LilGreenGuy/Alabama" target="_blank" rel="noopener noreferrer">
+							<a href="https://github.com/nickbhenderson/Alabama" target="_blank" rel="noopener noreferrer">
 								View Repository
 							</a>
 						</p>
@@ -105,7 +105,7 @@ export default function Home() {
 						</p>
 						<p className="github-link">
 							<a
-								href="https://github.com/LilGreenGuy/World-Map"
+								href="https://github.com/nickbhenderson/World-Map"
 								target="_blank"
 								rel="noopener noreferrer">
 								View Repository
@@ -126,7 +126,7 @@ export default function Home() {
 				<div className="container projects-card">
 					<aside className="column project-img">
 						<a
-							href="https://lilgreenguy.github.io/etch-a-sketch/"
+							href="https://nickbhenderson.github.io/etch-a-sketch/"
 							target="_blank"
 							rel="noopener noreferrer">
 							<img src="/images/etch_a_sketch.png" alt="Etch-a-Sketch screenshot" />
@@ -140,7 +140,7 @@ export default function Home() {
 						</p>
 						<p className="github-link">
 							<a
-								href="https://github.com/LilGreenGuy/etch-a-sketch"
+								href="https://github.com/nickbhenderson/etch-a-sketch"
 								target="_blank"
 								rel="noopener noreferrer">
 								View Repository
@@ -172,10 +172,11 @@ export default function Home() {
 					<div>
 						<h3 id="skills">Skills</h3>
 						<ul className="skills-list">
-							<li>JavaScript (ES6+)</li>
+							<li>COBOL</li>
 							<li>TypeScript</li>
 							<li>Python</li>
 							<li>C</li>
+							<li>Java</li>
 							<li>HTML5</li>
 							<li>CSS3</li>
 							<li>React</li>
